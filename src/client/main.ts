@@ -74,9 +74,9 @@ function exportParticipationCsv(): void {
   ].join("\n");
   saveDownload("run-eu-participation-history.csv", csv, "text/csv");
 }
-
 function handleDocumentClick(event: MouseEvent): void {
   if (!(event.target instanceof Element)) return;
+
   const target = event.target;
 
   if (exportSubmittedAnswers(target)) return;
@@ -85,15 +85,28 @@ function handleDocumentClick(event: MouseEvent): void {
   if (handleCollectionClick(target)) return;
 
   const viewButton = target.closest<HTMLElement>("[data-view]");
-  if (viewButton?.dataset.view) switchView(viewButton.dataset.view);
+  if (viewButton?.dataset.view) {
+    switchView(viewButton.dataset.view);
+  }
+
   const goButton = target.closest<HTMLElement>("[data-go]");
-  if (goButton?.dataset.go) switchView(goButton.dataset.go);
+  if (goButton?.dataset.go) {
+    switchView(goButton.dataset.go);
+  }
 }
 
 function initializeEvents(): void {
   $("#application-detail-content").addEventListener("submit", (event) => {
-    if ((event.target as HTMLElement).id === "app-detail-form") {
-      void saveApplicationForm(event);
+    const target = event.target;
+
+
+    if (!(target instanceof HTMLFormElement)) {
+      console.error("Submit event did not originate from a form:", target);
+      return;
+    }
+
+    if (target.id === "app-detail-form") {
+      void saveApplicationForm(event, target);
     }
   });
   $("#modal-form").addEventListener("submit", (event) => void saveModalForm(event));

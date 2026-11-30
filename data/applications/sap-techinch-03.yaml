@@ -1,0 +1,180 @@
+"programme":
+  "id": "SAP-TECHINCH-01"
+  "name": "Innovative Workshop: 3D Technology and Inclusive Health"
+  "type": "SAP"
+  "country": "Spain"
+  "location": "Burgos"
+  "ects": 1
+  "url": "https://run.eu/products/sap-techinch-01"
+  "application_deadline": "2026-10-15"
+  "online_sessions": []
+  "in_person":
+    "start": "2027-01-25"
+    "end": "2027-01-29"
+  "eligibility_notes":
+    - "Open to bachelor and master degree students from all academic backgrounds."
+    - "English is the language of instruction."
+    - "Selection aims for balanced gender, geographical origin and study-field representation."
+    - "Student Council members receive priority."
+    - "Academic recognition depends on the home institution's regulations."
+  "verification":
+    "status": "verify_before_submission"
+    "last_checked": "2026-11-04"
+    "notes":
+      "Official RUN-EU listing verified. Application deadline was 15 October 2026 and has passed.
+      Confirm whether late applications or additional calls are possible. Funding depends on
+      departure institution and travel method."
+  "tags":
+    - "3d-printing"
+    - "fusion-360"
+    - "cad"
+    - "fdm"
+    - "mechanical-design"
+    - "assistive-technology"
+    - "inclusive-health"
+    - "prototyping"
+    - "accessibility"
+    - "engineering"
+    - "interdisciplinary"
+    - "international"
+"shared_question_refs":
+  - "participation-history"
+"application":
+  "id": "APP-2027-003"
+  "status": "submitted"
+  "submitted_at": "2026-11-04"
+  "outcome": "pending"
+  "outcome_received_at": null
+  "outcome_feedback": ""
+  "application_reference": ""
+  "contact_person": "Ana María Lara Palma"
+  "notes":
+    "Particularly relevant due to existing Fusion 360 CAD and FDM 3D printing experience.
+    Interested in developing mechanical design skills, functional assemblies, tolerances and
+    assistive technology prototyping. Lead institution: University of Burgos."
+"questions":
+  - "id": "Q-001"
+    "order": 1
+    "wording":
+      "Have you ever participated in a RUN-EU Short Learning Opportunity? No / Yes (please name
+      all the Short Learning Opportunity/ies you have attended) *\n"
+    "type": "short_text"
+    "required": true
+    "options": []
+    "answer_history":
+      - "revision": 1
+        "created_at": "2026-11-04"
+        "answer": "Hack Your Device, Fundamentals of Cyber Security
+
+          Engineering Applications in Python – 3rd edition
+
+          DESIGNING STEAM PROJECTS
+
+          Speak, Lead, Succeed!
+
+          Dreaming of a Green Christmas"
+        "submitted": true
+        "notes": ""
+        "submitted_at": "2026-11-04"
+    "current_revision": 1
+  - "id": "Q-002"
+    "order": 2
+    "wording":
+      "How will your participation in this RUN-EU Short Learning Opportunity impact your
+      academic/professional path? *\n"
+    "type": "long_text"
+    "required": true
+    "options": []
+    "answer_history":
+      - "revision": 1
+        "created_at": "2026-11-04"
+        "answer":
+          "This SAP seems an excellent opportunity to increase my interest in 3D printing and CAD,
+          while at the same time exploring new areas of engineering. Despite already having some
+          experience with Fusion360 and FDM printers i still need to improve my knowledge of
+          mechanical design and actually designing practical and useful solutions. This SAP, i
+          believe will grant me opportunity to connect with people with different backgrounds, which
+          is very often the case at a professional level. This experience will also help me gain
+          more knowledge on how to use engineering to improve people's lives "
+        "submitted": false
+        "notes": ""
+      - "revision": 2
+        "created_at": "2026-11-04"
+        "answer":
+          "This SAP seems an excellent opportunity to increase my interest in 3D printing and CAD,
+          while at the same time exploring new areas of engineering. Despite already having some
+          experience with Fusion360 and FDM printers i still need to improve my knowledge of
+          mechanical design and actually designing practical and useful solutions. This SAP, i
+          believe will grant me opportunity to connect with people with different backgrounds, which
+          is very often the case at a professional level. This experience will also help me gain
+          more knowledge on how to use engineering to improve people's lives "
+        "submitted": true
+        "notes": ""
+        "submitted_at": "2026-11-04"
+    "current_revision": 2
+  - "id": "Q-003"
+    "order": 3
+    "wording":
+      "What is your motivation for applying to this RUN-EU Short Learning Opportunity? What do
+      you want to learn from this RUN-EU Short Learning Opportunity? *\n"
+    "type": "long_text"
+    "required": true
+    "options": []
+    "answer_history":
+      - "revision": 1
+        "created_at": "2026-11-04"
+        "answer":
+          "My motivation to apply for this SAP comes from wanting to understand how to use 3D
+          printing in order to develop solutions that solve a pain point in someone's lives. I'm
+          very curious about how we can go from a problem that someone has currently and use
+          engineering to overcome that problem. Furthermore this SAP will help me to connect with
+          people that have different skill sets and backgrounds than me, but will be extremely
+          useful as we may collaborate after this SAP"
+        "submitted": false
+        "notes": ""
+      - "revision": 2
+        "created_at": "2026-11-04"
+        "answer":
+          "My motivation to apply for this SAP comes from wanting to understand how to use 3D
+          printing in order to develop solutions that solve a pain point in someone's lives. I'm
+          very curious about how we can go from a problem that someone has currently and use
+          engineering to overcome that problem. Furthermore this SAP will help me to connect with
+          people that have different skill sets and backgrounds than me, but will be extremely
+          useful as we may collaborate after this SAP"
+        "submitted": true
+        "notes": ""
+        "submitted_at": "2026-11-04"
+    "current_revision": 2
+  - "id": "Q-004"
+    "order": 4
+    "wording": "Do you have any dietary requirement? No / Yes (Please, specify) *\n"
+    "type": "long_text"
+    "required": true
+    "options": []
+    "answer_history":
+      - "revision": 1
+        "created_at": "2026-11-04"
+        "answer": "No"
+        "submitted": false
+        "notes": ""
+      - "revision": 2
+        "created_at": "2026-11-04"
+        "answer": "No"
+        "submitted": true
+        "notes": ""
+        "submitted_at": "2026-11-04"
+    "current_revision": 2
+  - "id": "Q-005"
+    "order": 5
+    "wording": "Are you a member of the Student council, an ambassador or SKATER for RUN-EU? *\n"
+    "type": "short_text"
+    "required": true
+    "options": []
+    "answer_history":
+      - "revision": 1
+        "created_at": "2026-11-04"
+        "answer": "Member of Student Council "
+        "submitted": true
+        "notes": ""
+        "submitted_at": "2026-11-04"
+    "current_revision": 1

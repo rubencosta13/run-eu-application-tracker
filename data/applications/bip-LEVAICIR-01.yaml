@@ -1,0 +1,170 @@
+"programme":
+  "id": "BIP-LEVAICIR-01"
+  "name": "Leveraging AI Tools for Business Circular Economy Solutions"
+  "type": "BIP"
+  "country": "Ireland"
+  "location": "Limerick"
+  "host_institution": "Technological University of the Shannon (TUS)"
+  "ects": 5
+  "language": "English"
+  "url": "https://run.eu/products/bip-levaicir-01"
+  "application_deadline": "2026-11-30"
+  "online_sessions":
+    - "start": "2027-02-15"
+      "end": "2027-02-15"
+      "title": "Welcome & Module 1 - Rethinking Value"
+      "details": "Programme introduction, circular economy principles, lifecycle thinking and regulatory
+        frameworks."
+    - "start": "2027-02-15"
+      "end": "2027-03-04"
+      "title": "Preparatory Research for Face-to-Face Week"
+      "details": "Online learning path, regional group research and individual video production."
+    - "start": "2027-02-16"
+      "end": "2027-02-16"
+      "title": "Module 2 - Material Forensics"
+      "details": "Material flows, industrial systems and inefficiency analysis."
+    - "start": "2027-03-01"
+      "end": "2027-03-01"
+      "title": "Module 3 - The Green Transition"
+      "details": "Sustainability, UN Sustainable Development Goals and European policies."
+    - "start": "2027-03-02"
+      "end": "2027-03-02"
+      "title": "Module 4 - The Green Algorithm"
+      "details": "Digital and AI tools for sustainability and sustainable decision-making."
+    - "start": "2027-03-12"
+      "end": "2027-04-02"
+      "title": "Full Circle - Group Debrief & Personal Reflection"
+      "details": "Group debriefing and individual reflection on the programme experience."
+    - "start": "2027-03-18"
+      "end": "2027-03-18"
+      "title": "Review of BIP"
+      "details": "Online review session, 17:00-19:00 GMT."
+  "in_person":
+    "start": "2027-03-08"
+    "end": "2027-03-12"
+    "location": "TUS Limerick, Ireland"
+  "eligibility_notes":
+    - "Open to RUN-EU students from Business, Digital Innovation, Social Science, Environment &
+      Sustainability, Engineering or Humanities."
+    - "Bachelor degree students from participating partner organisations (HAMK, Howest, NHLS, UBU
+      and TUS) receive priority."
+    - "Selection is based on order of submission, motivation and balanced representation of RUN-EU
+      member institutions."
+    - "English is the language of instruction."
+    - "Academic recognition is awarded according to home institution and RUN-EU Erasmus+ mobility
+      guidelines."
+    - "Erasmus+ funding is available. Grant details must be confirmed with the home institution's
+      International Office."
+  "learning_outcomes":
+    - "Understand circular economy principles and distinguish them from linear economic models."
+    - "Analyse industrial systems, material flows and operational inefficiencies."
+    - "Understand waste regeneration, zero waste and sustainable development."
+    - "Apply AI tools to support sustainable design and circular product lifecycles."
+    - "Develop critical thinking, creativity and problem-solving skills for circular economy
+      challenges."
+  "organisations":
+    "lead": "Technological University of the Shannon (TUS)"
+    "partners":
+      - "Howest University of Applied Sciences"
+      - "Häme University of Applied Sciences (HAMK)"
+      - "NHL Stenden University of Applied Sciences"
+      - "University of Burgos (UBU)"
+  "verification":
+    "status": "open_for_applications"
+    "last_checked": "2026-11-19"
+    "notes": "Official RUN-EU listing verified on 19 November 2026. Application deadline is 30 November
+      2026. Programme runs from 15 February to 9 April 2027. Face-to-face activities take place at
+      TUS Limerick from 8 to 12 March 2027. Confirm eligibility and Erasmus+ grant arrangements with
+      the home institution.\n"
+  "tags":
+    - "artificial-intelligence"
+    - "ai-tools"
+    - "circular-economy"
+    - "sustainability"
+    - "business"
+    - "digital-innovation"
+    - "zero-waste"
+    - "waste-management"
+    - "industrial-systems"
+    - "material-flows"
+    - "sustainable-design"
+    - "problem-solving"
+    - "interdisciplinary"
+    - "international"
+    - "erasmus-plus"
+"shared_question_refs":
+  - "participation-history"
+"application":
+  "id": "APP-2027-004"
+  "status": "submitted"
+  "submitted_at": null
+  "outcome": "pending"
+  "outcome_received_at": null
+  "outcome_feedback": ""
+  "application_reference": ""
+  "contact_person": ""
+  "notes": "Interested in exploring the intersection between artificial intelligence, business and
+    sustainability. Particularly relevant to understanding how AI can be applied to real-world
+    problems, optimise industrial processes and develop more sustainable solutions. Application
+    questions and contact details still need to be confirmed through the RUN-EU application
+    portal.\n"
+"questions":
+  - "id": "Q-001"
+    "order": 1
+    "wording": "Have you ever participated in a RUN-EU Short Learning Opportunity? No / Yes (please name
+      all the Short Learning Opportunity/ies you have attended)\n"
+    "type": "long_text"
+    "required": true
+    "options": []
+    "answer_history":
+      - "revision": 1
+        "created_at": "2026-11-20"
+        "answer": "Yes, I've participated in the following SLOs:
+
+
+          \ Hack Your Device, Fundamentals of Cyber Security
+
+          Engineering Applications in Python – 3rd edition
+
+          DESIGNING STEAM PROJECTS
+
+          Speak, Lead, Succeed!
+
+          Dreaming of a Green Christmas"
+        "submitted": true
+        "notes": ""
+        "submitted_at": "2026-11-20"
+    "current_revision": 1
+  - "id": "Q-002"
+    "order": 2
+    "wording": "What is your motivation for applying to this RUN-EU Short Learning Opportunity? What do
+      you want to learn from this RUN-EU Short Learning Opportunity? "
+    "type": "long_text"
+    "required": true
+    "options": []
+    "answer_history":
+      - "revision": 1
+        "created_at": "2026-11-20"
+        "answer": "One of my main motivations for applying to this BIP comes from the interest in both AI
+          and Business. I spend a considerate amount of time researching and learning about
+          businesses, however, AI is one of my core skills due to my bachelors and my involvement
+          with it. This BIP also caught my attention because I get to be able to understand how
+          technology can be used to meet business challenges, improve efficiency and encourage
+          sustainable practices "
+        "submitted": false
+        "notes": "lets see"
+    "current_revision": 1
+  - "id": "Q-003"
+    "order": 3
+    "wording": "Do you have any dietary requirement? No / Yes (Please, specify) "
+    "type": "long_text"
+    "required": true
+    "options": []
+    "answer_history":
+      - "revision": 1
+        "created_at": "2026-11-19"
+        "answer": "Not Applicable"
+        "submitted": true
+        "notes": ""
+        "submitted_at": "2026-11-19"
+    "current_revision": 1

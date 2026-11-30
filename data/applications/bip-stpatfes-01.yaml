@@ -31,8 +31,8 @@
   - "participation-history"
 "application":
   "id": "APP-2027-001"
-  "status": "preparing"
-  "submitted_at": null
+  "status": "submitted"
+  "submitted_at": "2026-11-30"
   "outcome": "pending"
   "outcome_received_at": null
   "outcome_feedback": ""
@@ -107,10 +107,21 @@
           their experiences. With this programme, i hope to better understand the relationship of
           tourism, cultural traditions and sustainability, while improving my communication and
           teamwork skills."
-        "submitted": true
+        "submitted": false
         "notes": "First Draft"
-        "submitted_at": "2026-11-02"
-    "current_revision": 3
+      - "revision": 4
+        "created_at": "2026-11-30"
+        "answer": "My motivation for applying to this project comes from wanting to understand how festivals
+          help preserve cultural identity, bring communities together and contribute to local
+          development of the region. Besides that, I see this BIP as an excellent opportunity to
+          broaden my network and improve my soft skills and also to give me some experience on
+          working with people from different backgrounds and areas of interest
+
+          \n"
+        "submitted": true
+        "notes": ""
+        "submitted_at": "2026-11-30"
+    "current_revision": 4
   - "id": "Q-003"
     "order": 3
     "wording": "What is your field of study or research area? *\n"
@@ -169,7 +180,28 @@
           initiatives that i'm involved in. "
         "submitted": false
         "notes": ""
-    "current_revision": 2
+      - "revision": 3
+        "created_at": "2026-11-02"
+        "answer": "I want to take part in this BIP because I want to understand how festivals bring people
+          together, preserve traditions, give back to the society and strengthen local communities.
+          I also would like to exchange with other students, learn from what the festivals from
+          their countries do well that could be implemented towards the festival in Q6 and other
+          initiatives that i'm actively involved in. "
+        "submitted": false
+        "notes": ""
+      - "revision": 4
+        "created_at": "2026-11-30"
+        "answer": "I want to understand how festivals bring people together, preserve traditions, give back
+          to the society and strengthen local communities. I also would like to exchange with other
+          students, learn from what the festivals from their countries do well that could be
+          implemented towards the festival in Q.6 and other initiatives that i'm actively involved
+          in.
+
+          \n"
+        "submitted": true
+        "notes": ""
+        "submitted_at": "2026-11-30"
+    "current_revision": 4
   - "id": "Q-006"
     "order": 6
     "wording": "Outline a festival or food tradition from your own country or region. What makes it
@@ -177,5 +209,38 @@
     "type": "long_text"
     "required": true
     "options": []
-    "answer_history": []
-    "current_revision": 0
+    "answer_history":
+      - "revision": 1
+        "created_at": "2026-11-02"
+        "answer": ""
+        "submitted": false
+        "notes": "In Leiria, there's a gastronomic tradition that celebrates our connection to the sea:
+          \"Festival da Sardinha\" at Praia do Pedrógão. What draws people in are the grilled
+          sardines, the lively atmosphere, and the chance to soak up some real local culture. The
+          festival could be made more sustainable by backing local fishermen and producers, running
+          beach clean-ups, and getting visitors to use public transport so there’s less traffic and
+          fewer emissions."
+      - "revision": 2
+        "created_at": "2026-11-02"
+        "answer": "In Leiria, there's a gastronomic tradition that celebrates our connection to the sea:
+          \"Festival da Sardinha\" at Praia do Pedrógão. What draws people in are the grilled
+          sardines, the lively atmosphere, and the chance to soak up some real local culture. The
+          festival could be made more sustainable by backing local fishermen and producers, running
+          beach clean-ups, and getting visitors to use public transport so there’s less traffic and
+          fewer emissions."
+        "submitted": false
+        "notes": ""
+      - "revision": 3
+        "created_at": "2026-11-30"
+        "answer": "In Leiria, there's a gastronomic tradition that celebrates our connection to the sea:
+          \"Festival da Sardinha\" at Praia do Pedrógão. The main attractions are the grilled
+          sardines, the atmosphere, and the chance to get in some real local culture. I believe that
+          this festival could be made more sustainable by backing local fishermen and producers,
+          having some beach clean-ups a little before summer season, and getting visitors to use
+          public transport so there’s less traffic and fewer emissions.
+
+          \n"
+        "submitted": true
+        "notes": ""
+        "submitted_at": "2026-11-30"
+    "current_revision": 3
